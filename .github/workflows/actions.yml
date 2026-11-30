@@ -46,6 +46,7 @@ jobs:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           WDM_LOCAL: "1"
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # Fallback: raises limit from 60→5000/hr
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
         run: python lotteryscraped_optimized_condensed_dual.py
           
       - name: commit files
